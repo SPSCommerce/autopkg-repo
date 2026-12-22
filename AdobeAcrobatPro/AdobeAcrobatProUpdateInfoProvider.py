@@ -33,7 +33,7 @@ VERSION_DEFAULT = "latest"
 TARGET_DEFAULT = "10.9"
 META_BASE_URL = "https://armmf.adobe.com/arm-manifests/mac"
 MANIFEST_URL_TEMPLATE = META_BASE_URL + "/{MAJREV}/manifest_url_template.txt"
-DL_BASE_URL = "http://armdl.adobe.com"
+DL_BASE_URL = "https://armdl.adobe.com"
 
 _URL_VARS = {"PROD": "com_adobe_Acrobat_Pro", "PROD_ARCH": "univ"}
 SUPPORTED_VERS = ["9", "10", "11"]
