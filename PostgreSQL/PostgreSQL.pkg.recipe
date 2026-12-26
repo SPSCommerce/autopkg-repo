@@ -36,7 +36,7 @@
                 <key>source_path</key>
                 <string>%pathname%/postgresql-%match%-1-osx.app</string>
                 <key>destination_path</key>
-                <string>%RECIPE_CACHE_DIR%/Scripts/postgresql-%match%-1-osx.app</string>
+                <string>%RECIPE_CACHE_DIR%/Scripts/PostgreSQL.app</string>
                 <key>overwrite</key>
                 <true/>
             </dict>
@@ -54,10 +54,10 @@
                 <string>#!/bin/bash
 
 # Determine working directory
-install_dir=$(dirname $0)
+install_dir=$(dirname "$0")
 
 # install with no UI
-"${install_dir}/postgresql-%match%-1-osx.app/Contents/MacOS/osx-x86_64" --unattendedmodeui none --mode unattended</string>
+"${install_dir}/PostgreSQL.app/Contents/MacOS/osx-x86_64" --unattendedmodeui none --mode unattended</string>
             </dict>
         </dict>
         <dict>
