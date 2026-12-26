@@ -25,7 +25,7 @@
                 <key>url</key>
                 <string>https://www.pgadmin.org/download/pgadmin-4-macos/</string>
                 <key>re_pattern</key>
-                <string>href="(https://.*?/macos/)"&gt;pg</string>
+                <string>href="(https://ftp.postgresql.org/pub/pgadmin/pgadmin4/v\d+(?:\.\d+)+/macos/)"&gt;pg</string>
                 <key>request_headers</key>
                 <dict>
                     <key>user-agent</key>
@@ -41,7 +41,7 @@
                 <key>url</key>
                 <string>%match%</string>
                 <key>re_pattern</key>
-                <string>href="(https://.*?\.dmg)"&gt;&lt;</string>
+                <string>href="(https://ftp.postgresql.org/pub/pgadmin/pgadmin4/v\d+(?:\.\d+)+/macos/[^"/]+\.dmg)"&gt;&lt;</string>
                 <key>request_headers</key>
                 <dict>
                     <key>user-agent</key>
